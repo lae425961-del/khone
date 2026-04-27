@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ປະຫວັດຮ້ານ - ຮ້ານຄ້າເມືອງແມດ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sriracha&family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/ສິນຄ້າ..css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <img src="img/Logo.jpg" alt="โลโก้าร้าน">
+                    <h1></h1>
+                </div>
+                <div class="shop-name">
+                    <h2>🔍JEMMY Shopee</h2>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-home nav-icon"></i> ຫນ້າຫຼັກ</a></li>
+                <li><a href="ປະຫວັດຮ້ານ.html" class="active"><i class="fas fa-history nav-icon"></i> ປະຫວັດຮ້ານ</a></li>
+                <li class="dropdown">
+                    <a href="#">
+                        <i class="fas fa-shopping-bag nav-icon"></i> ສິນຄ້າ 
+                        <i class="fas fa-chevron-down dropdown-arrow"></i>
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="ເກີບແຕະ.html"><i class="fas fa-tshirt dropdown-icon"></i> ເກີບແຕະ</a>
+                        <a href="ເກີບຊຸກ.html"><i class="fas fa-home dropdown-icon"></i> ເກີບຊຸກ</a>
+                        <a href="ເກີບຜ້າໃບ.html"><i class="fas fa-couch dropdown-icon"></i> ເກີບຜ້າໃບ</a>
+                    </div>
+                </li>
+                <li><a href="members.html"><i class="fas fa-users nav-icon"></i> ສະມາຊິກ</a></li>
+                <li><a href="contact.html"><i class="fas fa-phone nav-icon"></i> ຕິດຕໍ່</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Main Content -->
+    <div class="container">
+        <div class="products-section">
+            <h1><i class="fas fa-shopping-bag"></i> ສິນຄ້າຂອງເຮົາ</h1>
+            
+                <!-- ເກີບແຕະ -->
+                <div id="clothing" class="category-content active">
+                    <h2><i class="fas fa-tshirt"></i> ເກີບແຕະ</h2>
+                    <div class="product-grid">
+                        <!-- ສິນຄ້າ 1 -->
+                        <div class="product-card">
+                            <img src="img/shoe1.jpg" alt="ເກີບແຕະ 1">
+                            <h3>ເກີບແຕະ JM01</h3>
+                            <p class="price">120,000 ກີບ</p>
+                            <p class="description">ເກີບແຕະທີ່ມີລັກສະນະເປັນເອກະລັກ ອ່ອນນຸ່ມສະບາຍ</p>
+                            <button class="add-to-cart">ເພີ່ມໃສ່ກະຕ່າ</button>
+                        </div>
+                        
+                        <!-- ສິນຄ້າ 2 -->
+                        <div class="product-card">
+                            <img src="img/shoe2.jpg" alt="ເກີບແຕະ 2">
+                            <h3>ເກີບແຕະ JM02</h3>
+                            <p class="price">150,000 ກີບ</p>
+                            <p class="description">ເກີບແຕະຄຸນນະພາບສູງ ຜະລິດຈາກວັດຖຸດິບທີ່ດີ</p>
+                            <button class="add-to-cart">ເພີ່ມໃສ່ກະຕ່າ</button>
+                        </div>
+                        
+                        <!-- ສິນຄ້າ 3 -->
+                        <div class="product-card">
+                            <img src="img/shoe3.jpg" alt="ເກີບແຕະ 3">
+                            <h3>ເກີບແຕະ JM03</h3>
+                            <p class="price">180,000 ກີບ</p>
+                            <p class="description">ເກີບແຕະແບບພິເສດ ອອກແບບໂດຍຊ່າງມືອາຊີບ</p>
+                            <button class="add-to-cart">ເພີ່ມໃສ່ກະຕ່າ</button>
+                        </div>
+                    </div>
+                </div>
+                
+                        
+            
+            <!-- ຂໍ້ເປັນພິເສດ -->
+            <div class="special-offers">
+                <h2><i class="fas fa-tag"></i> ຂໍ້ເປັນພິເສດ</h2>
+                <div class="offer-cards">
+                    <!-- ຂໍ້ເປັນພິເສດ 1 -->
+                    <div class="offer-card">
+                        <div class="offer-badge">ສ່ວນຫຼຸດ 20%</div>
+                        <img src="img/offer1.jpg" alt="ຂໍ້ເປັນພິເສດ 1">
+                        <h3>ຊຸດເກີບແຕະ + ເກີບຜ້າໃບ</h3>
+                        <p class="original-price">350,000 ກີບ</p>
+                        <p class="discounted-price">280,000 ກີບ</p>
+                        <button class="buy-now">ສັ່ງຊື້ດຽວນີ້</button>
+                    </div>
+                    
+                    <!-- ຂໍ້ເປັນພິເສດ 2 -->
+                    <div class="offer-card">
+                        <div class="offer-badge">ມອບຂວັນ</div>
+                        <img src="img/offer2.jpg" alt="ຂໍ້ເປັນພິເສດ 2">
+                        <h3>ຊື້ເກີບຊຸກ 1 ຄູ່ ຮັບເກີບ 1 ຄູ່</h3>
+                        <p class="original-price">300,000 ກີບ</p>
+                        <p class="discounted-price">300,000 ກີບ + ຂວັນ</p>
+                        <button class="buy-now">ສັ່ງຊື້ດຽວນີ້</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-info-circle section-icon"></i> ກ່ຽວກັບເຮົາ</h3>
+                    <p> Cafe Amazon ໄດ້ແຮງບັນດານໃຈມາຈາກ "ປ່າອາເມຊອນ" ເຊິ່ງມີຄວາມຊຸ່ມຊື່ນ, ຮົ່ມລື່ນ ແລະ ເປັນແຫຼ່ງກາແຟສຳຄັນຂອງໂລກ. 
+                        ກໍ່ຕັ້ງເມື່ອປີ 2002 ໂດຍບໍລິສັດ PTT ປະເທດລາວ ເຊິ່ງມີຄອນເຊັບສ້າງຄວາມສົດຊື່ນສຳຫຼັບນັກເດີນທາງ.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://line.me" target="_blank"><i class="fab fa-line"></i></a>
+                        <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3><i class="fas fa-phone section-icon"></i> ຕິດຕໍ່ເຮົາ </h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt contact-icon"></i> ຕັ້ງຢູ່ບ້ານໂພນຫມີ, ເມືອງວຽງຄຳ, ແຂວງວຽງຈັນ</li>
+                        <li><i class="fas fa-phone contact-icon"></i> 020 9222 6048</li>
+                        <li><i class="fas fa-envelope contact-icon"></i> Lamngern089@gmail.com</li>
+                        <li><i class="fas fa-clock contact-icon"></i> ເລີ່ມເປີດຮ້ານ 7:00 AM - 20:00 PM  </li>
+                    </ul>
+                </div>
+                
+                                <div class="footer-section">
+                    <h3><img src="https://cdn-icons-png.flaticon.com/512/854/854878.png" alt="map icon" class="section-icon"> ແຜນທີ່ຮ້ານ </h3>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps?q=Ban+Phone+Mi,+Vientiane+Province,+Laos&output=embed" allowfullscreen> </iframe>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; Cafe Amazon </p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
